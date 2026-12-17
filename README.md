@@ -27,10 +27,13 @@ coe2/
                   (moment and EM decoders), outer-product Laplace
   reportlevel.py  report-level EM (reference implementation, same iterates)
   data.py         dataset loaders and public preprocessing maps
+  defenses.py     poisoning defences: EMF filter of DAP, LDPRecover and LDPRecover*
 experiments/
   accuracy.py     all methods, four public datasets, five budgets
   channel.py      ranks, conditioning, row-space residuals, decoder bias bounds
-  attacks.py      four manipulation strategies and the task-count test
+  attacks.py      four data-poisoning strategies and the task-count test
+  defenses.py     dedicated defences (DAP's EMF, LDPRecover) on the same attacked reports
+  defense_tables.py  LaTeX tables of the defence comparison
   queries.py      pairwise joint exceedance queries (matched population)
   ablation.py     component ablation and solver traces
   shift.py        matched vs shifted public reference, original-space error
@@ -57,7 +60,7 @@ use another data folder and `COE2_RESULTS` to write results elsewhere.
 ## Reproduce
 
 ```bash
-bash scripts/run_all.sh        # about 3 hours on 2 vCPUs
+bash scripts/run_all.sh        # about 4.5 hours on 2 vCPUs
 ```
 
 Single experiments, for example:
@@ -66,6 +69,7 @@ Single experiments, for example:
 cd experiments
 python3 accuracy.py Adult 30 2      # dataset, repetitions, worker processes
 python3 attacks.py Power 10
+python3 defenses.py Power 10
 python3 figures.py ../figures
 python3 tables.py
 ```

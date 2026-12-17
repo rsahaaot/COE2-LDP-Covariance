@@ -1,0 +1,79 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.5pt}\caption{Covariance error with dedicated poisoning defences on Adult, $\varepsilon=1$ (mean of 10 runs; lowest in bold).}
+\begin{tabular}{@{}llrrrrrrrrr@{}}\toprule $\alpha$ & Attack & EM & EM+EMF & WLS+EMF & LIN & DM-Q & DM-Q+EMF & DM-RR & RR+LDPR & RR+LDPR* \\\midrule
+0\% & clean & \textbf{0.074} & 0.38 & 1.1 & 0.16 & 0.19 & 0.61 & 0.14 & 0.14 & 0.14 \\
+\addlinespace[2pt]
+1\% & max & \textbf{0.11} & 0.57 & 1.3 & 0.29 & 0.42 & 0.54 & 0.18 & 0.17 & 0.14 \\
+1\% & inflate & \textbf{0.065} & 0.36 & 0.97 & 0.25 & 0.26 & 0.61 & 0.15 & 0.14 & 0.14 \\
+1\% & deflate & \textbf{0.064} & 0.35 & 1.0 & 0.24 & 0.20 & 0.61 & 0.16 & 0.15 & 0.14 \\
+1\% & concentr. & \textbf{0.075} & 0.36 & 1.1 & 1.2 & 0.88 & 0.59 & 0.37 & 0.37 & 0.38 \\
+\addlinespace[2pt]
+5\% & max & 0.78 & 0.82 & 1.8 & 2.1 & 3.5 & 0.62 & 1.2 & 1.1 & \textbf{0.16} \\
+5\% & inflate & \textbf{0.10} & 0.35 & 1.1 & 2.7 & 1.2 & 0.61 & 0.39 & 0.40 & 0.19 \\
+5\% & deflate & \textbf{0.080} & 0.32 & 1.3 & 0.97 & 0.39 & 0.79 & 0.24 & 0.24 & 0.20 \\
+5\% & concentr. & \textbf{0.078} & 0.35 & 1.7 & 3.5 & 3.6 & 0.55 & 1.8 & 1.3 & 1.8 \\
+\addlinespace[2pt]
+10\% & max & 2.4 & 0.73 & 2.4 & 4.7 & 8.9 & 0.63 & 3.8 & 4.0 & \textbf{0.21} \\
+10\% & inflate & \textbf{0.13} & 0.32 & 1.8 & 10 & 4.3 & 0.69 & 1.2 & 1.3 & 0.29 \\
+10\% & deflate & \textbf{0.091} & 0.25 & 1.4 & 3.1 & 0.96 & 0.78 & 0.44 & 0.49 & 0.47 \\
+10\% & concentr. & \textbf{0.078} & 0.31 & 2.2 & 3.5 & 3.6 & 0.61 & 2.9 & 1.4 & 2.9 \\
+\bottomrule\end{tabular}\end{table}
+
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.5pt}\caption{Covariance error with dedicated poisoning defences on Adult, $\varepsilon=4$ (mean of 10 runs; lowest in bold).}
+\begin{tabular}{@{}llrrrrrrrrr@{}}\toprule $\alpha$ & Attack & EM & EM+EMF & WLS+EMF & LIN & DM-Q & DM-Q+EMF & DM-RR & RR+LDPR & RR+LDPR* \\\midrule
+0\% & clean & {\boldmath$6.8{\times}10^{-3}$} & 0.22 & 0.42 & $7.1{\times}10^{-3}$ & $9.4{\times}10^{-3}$ & 0.46 & 0.035 & 0.035 & 0.035 \\
+\addlinespace[2pt]
+1\% & max & \textbf{0.018} & 0.26 & 0.62 & 0.019 & 0.030 & 0.45 & 0.052 & 0.051 & 0.034 \\
+1\% & inflate & {\boldmath$9.0{\times}10^{-3}$} & 0.17 & 0.46 & 0.013 & 0.014 & 0.45 & 0.040 & 0.040 & 0.035 \\
+1\% & deflate & {\boldmath$8.2{\times}10^{-3}$} & 0.19 & 0.37 & 0.015 & 0.015 & 0.49 & 0.036 & 0.037 & 0.036 \\
+1\% & concentr. & {\boldmath$7.8{\times}10^{-3}$} & 0.22 & 0.43 & 0.10 & 0.13 & 0.44 & 0.12 & 0.12 & 0.11 \\
+\addlinespace[2pt]
+5\% & max & 0.20 & 0.26 & 1.2 & 0.25 & 0.47 & 0.55 & 0.36 & 0.35 & \textbf{0.038} \\
+5\% & inflate & \textbf{0.027} & 0.21 & 0.61 & 0.19 & 0.15 & 0.47 & 0.14 & 0.14 & 0.040 \\
+5\% & deflate & \textbf{0.025} & 0.20 & 0.49 & 0.10 & 0.065 & 0.60 & 0.073 & 0.077 & 0.038 \\
+5\% & concentr. & \textbf{0.013} & 0.20 & 0.68 & 0.77 & 0.67 & 0.45 & 0.49 & 0.56 & 0.54 \\
+\addlinespace[2pt]
+10\% & max & 0.71 & 0.29 & 1.4 & 0.84 & 1.6 & 0.75 & 1.2 & 1.3 & \textbf{0.041} \\
+10\% & inflate & 0.056 & 0.24 & 0.78 & 0.73 & 0.57 & 0.56 & 0.41 & 0.44 & \textbf{0.040} \\
+10\% & deflate & 0.050 & 0.22 & 0.58 & 0.30 & 0.14 & 0.72 & 0.13 & 0.13 & \textbf{0.040} \\
+10\% & concentr. & \textbf{0.016} & 0.20 & 1.1 & 1.6 & 1.1 & 0.44 & 0.76 & 0.98 & 0.94 \\
+\bottomrule\end{tabular}\end{table}
+
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.5pt}\caption{Covariance error with dedicated poisoning defences on Power, $\varepsilon=1$ (mean of 10 runs; lowest in bold).}
+\begin{tabular}{@{}llrrrrrrrrr@{}}\toprule $\alpha$ & Attack & EM & EM+EMF & WLS+EMF & LIN & DM-Q & DM-Q+EMF & DM-RR & RR+LDPR & RR+LDPR* \\\midrule
+0\% & clean & {\boldmath$2.3{\times}10^{-4}$} & $1.2{\times}10^{-3}$ & $6.1{\times}10^{-4}$ & $8.5{\times}10^{-4}$ & $3.0{\times}10^{-4}$ & $3.2{\times}10^{-3}$ & $4.7{\times}10^{-4}$ & $4.7{\times}10^{-4}$ & $4.7{\times}10^{-4}$ \\
+\addlinespace[2pt]
+1\% & max & $9.2{\times}10^{-3}$ & $3.8{\times}10^{-3}$ & $7.9{\times}10^{-3}$ & 0.017 & 0.019 & $8.5{\times}10^{-3}$ & $6.7{\times}10^{-3}$ & $6.9{\times}10^{-3}$ & {\boldmath$2.1{\times}10^{-3}$} \\
+1\% & inflate & {\boldmath$5.4{\times}10^{-4}$} & $6.5{\times}10^{-4}$ & $4.1{\times}10^{-3}$ & 0.042 & 0.018 & $6.5{\times}10^{-3}$ & $6.1{\times}10^{-3}$ & $6.2{\times}10^{-3}$ & $2.1{\times}10^{-3}$ \\
+1\% & deflate & {\boldmath$5.3{\times}10^{-4}$} & $7.5{\times}10^{-4}$ & $4.2{\times}10^{-3}$ & 0.018 & $6.7{\times}10^{-3}$ & $8.6{\times}10^{-3}$ & $4.1{\times}10^{-3}$ & $4.2{\times}10^{-3}$ & $2.1{\times}10^{-3}$ \\
+1\% & concentr. & {\boldmath$2.5{\times}10^{-4}$} & $1.4{\times}10^{-3}$ & 0.023 & 0.25 & 0.22 & $2.9{\times}10^{-3}$ & 0.078 & 0.080 & 0.073 \\
+\addlinespace[2pt]
+5\% & max & 0.21 & 0.026 & 0.12 & 0.35 & 0.32 & 0.22 & 0.13 & 0.14 & {\boldmath$3.4{\times}10^{-3}$} \\
+5\% & inflate & {\boldmath$7.2{\times}10^{-4}$} & $2.0{\times}10^{-3}$ & 0.066 & 0.90 & 0.33 & 0.090 & 0.12 & 0.13 & 0.015 \\
+5\% & deflate & {\boldmath$7.2{\times}10^{-4}$} & $2.4{\times}10^{-3}$ & 0.036 & 0.35 & 0.11 & 0.031 & 0.037 & 0.042 & 0.043 \\
+5\% & concentr. & {\boldmath$2.6{\times}10^{-4}$} & $3.7{\times}10^{-3}$ & 0.23 & 3.7 & 2.6 & $3.0{\times}10^{-3}$ & 0.84 & 0.94 & 0.86 \\
+\addlinespace[2pt]
+10\% & max & 0.57 & 0.041 & 0.13 & 1.4 & 0.72 & 0.46 & 0.39 & 0.45 & {\boldmath$3.8{\times}10^{-3}$} \\
+10\% & inflate & {\boldmath$7.4{\times}10^{-4}$} & $4.7{\times}10^{-3}$ & 0.23 & 3.5 & 1.3 & 0.25 & 0.43 & 0.53 & 0.054 \\
+10\% & deflate & {\boldmath$7.4{\times}10^{-4}$} & $4.4{\times}10^{-3}$ & 0.13 & 1.4 & 0.41 & 0.15 & 0.14 & 0.18 & 0.16 \\
+10\% & concentr. & {\boldmath$2.7{\times}10^{-4}$} & $5.4{\times}10^{-3}$ & 0.47 & 3.7 & 3.7 & $3.0{\times}10^{-3}$ & 1.7 & 1.0 & 1.9 \\
+\bottomrule\end{tabular}\end{table}
+
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.5pt}\caption{Covariance error with dedicated poisoning defences on Power, $\varepsilon=4$ (mean of 10 runs; lowest in bold).}
+\begin{tabular}{@{}llrrrrrrrrr@{}}\toprule $\alpha$ & Attack & EM & EM+EMF & WLS+EMF & LIN & DM-Q & DM-Q+EMF & DM-RR & RR+LDPR & RR+LDPR* \\\midrule
+0\% & clean & {\boldmath$6.4{\times}10^{-6}$} & $1.7{\times}10^{-3}$ & $3.3{\times}10^{-3}$ & $9.9{\times}10^{-6}$ & $1.3{\times}10^{-5}$ & $2.9{\times}10^{-3}$ & $1.1{\times}10^{-4}$ & $1.1{\times}10^{-4}$ & $1.1{\times}10^{-4}$ \\
+\addlinespace[2pt]
+1\% & max & $9.4{\times}10^{-4}$ & $2.2{\times}10^{-3}$ & $3.9{\times}10^{-3}$ & $1.3{\times}10^{-3}$ & $2.3{\times}10^{-3}$ & $7.0{\times}10^{-3}$ & $1.4{\times}10^{-3}$ & $1.5{\times}10^{-3}$ & {\boldmath$1.2{\times}10^{-4}$} \\
+1\% & inflate & {\boldmath$3.0{\times}10^{-5}$} & $2.2{\times}10^{-3}$ & $5.2{\times}10^{-3}$ & $2.6{\times}10^{-3}$ & $2.1{\times}10^{-3}$ & $6.7{\times}10^{-3}$ & $1.3{\times}10^{-3}$ & $1.3{\times}10^{-3}$ & $1.2{\times}10^{-4}$ \\
+1\% & deflate & {\boldmath$4.8{\times}10^{-5}$} & $1.6{\times}10^{-3}$ & $4.1{\times}10^{-3}$ & $2.6{\times}10^{-3}$ & $1.9{\times}10^{-3}$ & $5.5{\times}10^{-3}$ & $1.6{\times}10^{-3}$ & $1.6{\times}10^{-3}$ & $1.2{\times}10^{-4}$ \\
+1\% & concentr. & {\boldmath$9.0{\times}10^{-5}$} & $1.9{\times}10^{-3}$ & $8.3{\times}10^{-3}$ & 0.022 & 0.032 & 0.031 & 0.023 & 0.023 & 0.022 \\
+\addlinespace[2pt]
+5\% & max & 0.031 & 0.013 & 0.022 & 0.030 & 0.050 & 0.056 & 0.033 & 0.037 & {\boldmath$2.0{\times}10^{-4}$} \\
+5\% & inflate & {\boldmath$1.8{\times}10^{-4}$} & $1.5{\times}10^{-3}$ & 0.022 & 0.064 & 0.047 & 0.034 & 0.031 & 0.034 & $2.0{\times}10^{-4}$ \\
+5\% & deflate & $2.6{\times}10^{-4}$ & $5.1{\times}10^{-3}$ & 0.017 & 0.030 & 0.014 & 0.023 & 0.011 & 0.012 & {\boldmath$1.5{\times}10^{-4}$} \\
+5\% & concentr. & {\boldmath$9.2{\times}10^{-4}$} & $1.8{\times}10^{-3}$ & 0.098 & 0.27 & 0.30 & $2.9{\times}10^{-3}$ & 0.20 & 0.22 & 0.20 \\
+\addlinespace[2pt]
+10\% & max & 0.11 & 0.045 & 0.086 & 0.11 & 0.17 & 0.17 & 0.12 & 0.14 & {\boldmath$4.3{\times}10^{-4}$} \\
+10\% & inflate & $5.4{\times}10^{-4}$ & $1.6{\times}10^{-3}$ & 0.068 & 0.24 & 0.16 & 0.10 & 0.11 & 0.13 & {\boldmath$4.0{\times}10^{-4}$} \\
+10\% & deflate & $7.1{\times}10^{-4}$ & $5.9{\times}10^{-3}$ & 0.048 & 0.11 & 0.049 & 0.054 & 0.033 & 0.044 & {\boldmath$2.8{\times}10^{-4}$} \\
+10\% & concentr. & {\boldmath$2.0{\times}10^{-3}$} & $4.5{\times}10^{-3}$ & 0.26 & 0.71 & 0.62 & $2.7{\times}10^{-3}$ & 0.40 & 0.51 & 0.46 \\
+\bottomrule\end{tabular}\end{table}
