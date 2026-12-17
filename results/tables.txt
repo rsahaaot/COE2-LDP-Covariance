@@ -1,0 +1,444 @@
+% accuracy table, key = fro2
+Adult & 0.5 & $2.00{\times}10^{-1}$ & $7.02{\times}10^{-1}$ & $\boldsymbol{1.83{\times}10^{-1}}$ & $1.49{\times}10^{1}$ & $5.15{\times}10^{-1}$ & $3.87{\times}10^{-1}$ & $4.10{\times}10^{-1}$ & $4.48{\times}10^{-1}$ & $7.98{\times}10^{0}$ & $1.54{\times}10^{-1}$ \\
+ & 1 & $\boldsymbol{8.27{\times}10^{-2}}$ & $1.74{\times}10^{-1}$ & $1.03{\times}10^{-1}$ & $2.62{\times}10^{0}$ & $1.47{\times}10^{-1}$ & $1.52{\times}10^{-1}$ & $1.46{\times}10^{-1}$ & $1.51{\times}10^{-1}$ & $3.85{\times}10^{0}$ & $1.54{\times}10^{-1}$ \\
+ & 2 & $\boldsymbol{2.27{\times}10^{-2}}$ & $3.55{\times}10^{-2}$ & $4.83{\times}10^{-2}$ & $2.07{\times}10^{-1}$ & $5.90{\times}10^{-2}$ & $6.65{\times}10^{-2}$ & $4.69{\times}10^{-2}$ & $4.38{\times}10^{-2}$ & $1.43{\times}10^{0}$ & $1.54{\times}10^{-1}$ \\
+ & 4 & $7.11{\times}10^{-3}$ & $\boldsymbol{7.07{\times}10^{-3}}$ & $8.08{\times}10^{-3}$ & $2.22{\times}10^{-2}$ & $4.04{\times}10^{-2}$ & $4.25{\times}10^{-2}$ & $1.40{\times}10^{-2}$ & $1.30{\times}10^{-2}$ & $4.10{\times}10^{-1}$ & $1.54{\times}10^{-1}$ \\
+ & 8 & $2.87{\times}10^{-3}$ & $2.67{\times}10^{-3}$ & $\boldsymbol{1.82{\times}10^{-3}}$ & $3.15{\times}10^{-3}$ & $3.62{\times}10^{-2}$ & $3.71{\times}10^{-2}$ & $6.29{\times}10^{-3}$ & $6.81{\times}10^{-3}$ & $1.17{\times}10^{-1}$ & $1.54{\times}10^{-1}$ \\
+\addlinespace[2pt]
+Power & 0.5 & $\boldsymbol{9.20{\times}10^{-4}}$ & $2.88{\times}10^{-3}$ & $1.21{\times}10^{-3}$ & $1.01{\times}10^{-1}$ & $1.79{\times}10^{-3}$ & $1.84{\times}10^{-3}$ & $1.75{\times}10^{-3}$ & $1.74{\times}10^{-3}$ & $2.87{\times}10^{-2}$ & $1.70{\times}10^{-2}$ \\
+ & 1 & $\boldsymbol{2.55{\times}10^{-4}}$ & $7.36{\times}10^{-4}$ & $7.42{\times}10^{-4}$ & $9.30{\times}10^{-3}$ & $4.95{\times}10^{-4}$ & $3.96{\times}10^{-4}$ & $4.57{\times}10^{-4}$ & $4.46{\times}10^{-4}$ & $1.03{\times}10^{-2}$ & $1.70{\times}10^{-2}$ \\
+ & 2 & $\boldsymbol{3.05{\times}10^{-5}}$ & $1.07{\times}10^{-4}$ & $1.42{\times}10^{-4}$ & $5.92{\times}10^{-4}$ & $1.33{\times}10^{-4}$ & $1.97{\times}10^{-4}$ & $7.16{\times}10^{-5}$ & $7.66{\times}10^{-5}$ & $3.06{\times}10^{-3}$ & $1.70{\times}10^{-2}$ \\
+ & 4 & $\boldsymbol{7.72{\times}10^{-6}}$ & $1.21{\times}10^{-5}$ & $1.02{\times}10^{-5}$ & $2.30{\times}10^{-5}$ & $1.28{\times}10^{-4}$ & $1.03{\times}10^{-4}$ & $9.23{\times}10^{-6}$ & $1.13{\times}10^{-5}$ & $7.44{\times}10^{-4}$ & $1.70{\times}10^{-2}$ \\
+ & 8 & $2.16{\times}10^{-6}$ & $2.19{\times}10^{-6}$ & $1.40{\times}10^{-6}$ & $\boldsymbol{1.24{\times}10^{-6}}$ & $1.15{\times}10^{-4}$ & $9.99{\times}10^{-5}$ & $1.88{\times}10^{-6}$ & $2.00{\times}10^{-6}$ & $2.07{\times}10^{-4}$ & $1.70{\times}10^{-2}$ \\
+\addlinespace[2pt]
+Covertype & 0.5 & $\boldsymbol{1.28{\times}10^{-1}}$ & $3.57{\times}10^{-1}$ & $4.37{\times}10^{-1}$ & $1.90{\times}10^{1}$ & $1.69{\times}10^{-1}$ & $1.88{\times}10^{-1}$ & $1.94{\times}10^{-1}$ & $1.89{\times}10^{-1}$ & $1.04{\times}10^{1}$ & $6.21{\times}10^{-1}$ \\
+ & 1 & $\boldsymbol{4.16{\times}10^{-2}}$ & $9.55{\times}10^{-2}$ & $2.30{\times}10^{-1}$ & $1.49{\times}10^{0}$ & $5.80{\times}10^{-2}$ & $5.79{\times}10^{-2}$ & $5.37{\times}10^{-2}$ & $5.14{\times}10^{-2}$ & $3.81{\times}10^{0}$ & $6.21{\times}10^{-1}$ \\
+ & 2 & $\boldsymbol{9.25{\times}10^{-3}}$ & $1.55{\times}10^{-2}$ & $4.14{\times}10^{-2}$ & $1.18{\times}10^{-1}$ & $2.42{\times}10^{-2}$ & $2.28{\times}10^{-2}$ & $1.13{\times}10^{-2}$ & $1.05{\times}10^{-2}$ & $1.13{\times}10^{0}$ & $6.21{\times}10^{-1}$ \\
+ & 4 & $2.66{\times}10^{-3}$ & $2.52{\times}10^{-3}$ & $5.35{\times}10^{-3}$ & $8.46{\times}10^{-3}$ & $1.50{\times}10^{-2}$ & $1.35{\times}10^{-2}$ & $2.70{\times}10^{-3}$ & $\boldsymbol{2.45{\times}10^{-3}}$ & $3.00{\times}10^{-1}$ & $6.21{\times}10^{-1}$ \\
+ & 8 & $1.00{\times}10^{-3}$ & $\boldsymbol{9.70{\times}10^{-4}}$ & $1.16{\times}10^{-3}$ & $1.15{\times}10^{-3}$ & $1.27{\times}10^{-2}$ & $1.20{\times}10^{-2}$ & $1.52{\times}10^{-3}$ & $1.47{\times}10^{-3}$ & $9.83{\times}10^{-2}$ & $6.21{\times}10^{-1}$ \\
+\addlinespace[2pt]
+MiniBooNE & 0.5 & $\boldsymbol{3.76{\times}10^{-2}}$ & $1.62{\times}10^{-1}$ & $7.90{\times}10^{-2}$ & $8.42{\times}10^{0}$ & $9.70{\times}10^{-2}$ & $8.78{\times}10^{-2}$ & $1.01{\times}10^{-1}$ & $8.67{\times}10^{-2}$ & $2.42{\times}10^{0}$ & $8.95{\times}10^{-2}$ \\
+ & 1 & $\boldsymbol{1.23{\times}10^{-2}}$ & $5.19{\times}10^{-2}$ & $3.98{\times}10^{-2}$ & $6.06{\times}10^{-1}$ & $3.32{\times}10^{-2}$ & $3.11{\times}10^{-2}$ & $2.83{\times}10^{-2}$ & $2.79{\times}10^{-2}$ & $6.75{\times}10^{-1}$ & $8.95{\times}10^{-2}$ \\
+ & 2 & $\boldsymbol{2.87{\times}10^{-3}}$ & $8.92{\times}10^{-3}$ & $1.01{\times}10^{-2}$ & $5.05{\times}10^{-2}$ & $1.25{\times}10^{-2}$ & $1.19{\times}10^{-2}$ & $5.24{\times}10^{-3}$ & $5.24{\times}10^{-3}$ & $2.49{\times}10^{-1}$ & $8.95{\times}10^{-2}$ \\
+ & 4 & $\boldsymbol{5.11{\times}10^{-4}}$ & $1.02{\times}10^{-3}$ & $1.10{\times}10^{-3}$ & $2.59{\times}10^{-3}$ & $8.91{\times}10^{-3}$ & $7.86{\times}10^{-3}$ & $8.18{\times}10^{-4}$ & $7.87{\times}10^{-4}$ & $7.53{\times}10^{-2}$ & $8.95{\times}10^{-2}$ \\
+ & 8 & $2.15{\times}10^{-4}$ & $2.18{\times}10^{-4}$ & $\boldsymbol{1.42{\times}10^{-4}}$ & $1.74{\times}10^{-4}$ & $8.00{\times}10^{-3}$ & $7.62{\times}10^{-3}$ & $1.76{\times}10^{-4}$ & $1.65{\times}10^{-4}$ & $2.39{\times}10^{-2}$ & $8.95{\times}10^{-2}$ \\
+\addlinespace[2pt]
+% ratio best-DM / COE2-EM and winners
+Adult 0.5 win Split-EM EM 0.2+-0.052 LIN 0.702 bestDM 0.387 ratio 1.93 split 0.183 PMPS 14.9 zero 0.154 pca {'COE2-EM': 0.963, 'COE2-LIN': 0.95, 'DM-PM-Q': 0.896, 'DM-RR': 0.9} reg {'COE2-EM': 21.409, 'COE2-LIN': 8.043, 'DM-PM-Q': 11.015, 'DM-RR': 12.522} mean {'COE2-EM': '7.65e-02', 'COE2-LIN': '3.14e-02', 'DM-PM-Q': '1.16e-01', 'Split-EM': '2.61e-02'} indef {'COE2-EM': np.float64(0.4), 'COE2-LIN': np.float64(1.0), 'DM-RR': np.float64(1.0), 'DM-PM-Q': np.float64(1.0), 'PM-PS': np.float64(1.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 630 fp 1.0306202910087027e-05 t 0.83 tlin 0.0055
+Adult 1.0 win COE2-EM EM 0.0827+-0.019 LIN 0.174 bestDM 0.146 ratio 1.77 split 0.103 PMPS 2.62 zero 0.154 pca {'COE2-EM': 0.906, 'COE2-LIN': 0.904, 'DM-PM-Q': 0.925, 'DM-RR': 0.902} reg {'COE2-EM': 4.481, 'COE2-LIN': 19.66, 'DM-PM-Q': 19.69, 'DM-RR': 18.972} mean {'COE2-EM': '2.20e-02', 'COE2-LIN': '8.32e-03', 'DM-PM-Q': '2.45e-02', 'Split-EM': '7.66e-03'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(1.0), 'DM-RR': np.float64(1.0), 'DM-PM-Q': np.float64(1.0), 'PM-PS': np.float64(1.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 630 fp 9.508851989784473e-06 t 1.13 tlin 0.0059
+Adult 2.0 win COE2-EM EM 0.0227+-0.0041 LIN 0.0355 bestDM 0.0438 ratio 1.93 split 0.0483 PMPS 0.207 zero 0.154 pca {'COE2-EM': 0.885, 'COE2-LIN': 0.832, 'DM-PM-Q': 0.84, 'DM-RR': 0.84} reg {'COE2-EM': 1.841, 'COE2-LIN': 6.336, 'DM-PM-Q': 13.719, 'DM-RR': 11.522} mean {'COE2-EM': '6.03e-03', 'COE2-LIN': '1.32e-03', 'DM-PM-Q': '4.65e-03', 'Split-EM': '1.84e-03'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.13333333333333333), 'DM-RR': np.float64(0.5333333333333333), 'DM-PM-Q': np.float64(0.43333333333333335), 'PM-PS': np.float64(1.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 630 fp 8.101663536502865e-06 t 1.95 tlin 0.0064
+Adult 4.0 win COE2-LIN EM 0.00711+-0.0015 LIN 0.00707 bestDM 0.013 ratio 1.83 split 0.00808 PMPS 0.0222 zero 0.154 pca {'COE2-EM': 0.729, 'COE2-LIN': 0.67, 'DM-PM-Q': 0.679, 'DM-RR': 0.869} reg {'COE2-EM': 0.776, 'COE2-LIN': 1.267, 'DM-PM-Q': 1.426, 'DM-RR': 9.928} mean {'COE2-EM': '2.18e-03', 'COE2-LIN': '3.78e-04', 'DM-PM-Q': '1.58e-03', 'Split-EM': '4.75e-04'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.3), 'DM-PM-Q': np.float64(0.0), 'PM-PS': np.float64(0.03333333333333333)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 630 fp 9.573381299735897e-06 t 5.51 tlin 0.0117
+Adult 8.0 win Split-EM EM 0.00287+-0.00042 LIN 0.00267 bestDM 0.00629 ratio 2.20 split 0.00182 PMPS 0.00315 zero 0.154 pca {'COE2-EM': 0.654, 'COE2-LIN': 0.478, 'DM-PM-Q': 0.6, 'DM-RR': 0.821} reg {'COE2-EM': 0.563, 'COE2-LIN': 0.803, 'DM-PM-Q': 1.038, 'DM-RR': 11.93} mean {'COE2-EM': '1.30e-03', 'COE2-LIN': '1.72e-04', 'DM-PM-Q': '8.01e-04', 'Split-EM': '1.43e-04'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.26666666666666666), 'DM-PM-Q': np.float64(0.0), 'PM-PS': np.float64(0.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 117 probs 630 fp 2.102022511270736e-05 t 31.91 tlin 0.0103
+Power 0.5 win COE2-EM EM 0.00092+-0.0002 LIN 0.00288 bestDM 0.00174 ratio 1.89 split 0.00121 PMPS 0.101 zero 0.017 pca {'COE2-EM': 0.23, 'COE2-LIN': 0.565, 'DM-PM-Q': 0.469, 'DM-RR': 0.428} reg {'COE2-EM': 1.728, 'COE2-LIN': 8.266, 'DM-PM-Q': 4.644, 'DM-RR': 4.604} mean {'COE2-EM': '3.29e-04', 'COE2-LIN': '2.63e-04', 'DM-PM-Q': '4.09e-04', 'Split-EM': '2.11e-04'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.15), 'DM-RR': np.float64(0.05), 'DM-PM-Q': np.float64(0.0), 'PM-PS': np.float64(1.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 200 fp 1.1604031189241964e-05 t 0.38 tlin 0.0185
+Power 1.0 win COE2-EM EM 0.000255+-5.5e-05 LIN 0.000736 bestDM 0.000396 ratio 1.55 split 0.000742 PMPS 0.0093 zero 0.017 pca {'COE2-EM': 0.14, 'COE2-LIN': 0.282, 'DM-PM-Q': 0.214, 'DM-RR': 0.214} reg {'COE2-EM': 0.947, 'COE2-LIN': 2.319, 'DM-PM-Q': 1.549, 'DM-RR': 1.879} mean {'COE2-EM': '1.28e-04', 'COE2-LIN': '5.96e-05', 'DM-PM-Q': '1.25e-04', 'Split-EM': '6.68e-05'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'DM-PM-Q': np.float64(0.0), 'PM-PS': np.float64(0.8)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 200 fp 1.0503396340089884e-05 t 0.36 tlin 0.0183
+Power 2.0 win COE2-EM EM 3.05e-05+-8.3e-06 LIN 0.000107 bestDM 7.16e-05 ratio 2.35 split 0.000142 PMPS 0.000592 zero 0.017 pca {'COE2-EM': 0.045, 'COE2-LIN': 0.104, 'DM-PM-Q': 0.095, 'DM-RR': 0.115} reg {'COE2-EM': 0.396, 'COE2-LIN': 0.881, 'DM-PM-Q': 0.721, 'DM-RR': 1.049} mean {'COE2-EM': '2.33e-05', 'COE2-LIN': '8.65e-06', 'DM-PM-Q': '1.94e-05', 'Split-EM': '2.01e-05'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'DM-PM-Q': np.float64(0.0), 'PM-PS': np.float64(0.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 200 fp 1.0288324363043857e-05 t 0.44 tlin 0.0171
+Power 4.0 win COE2-EM EM 7.72e-06+-1.5e-06 LIN 1.21e-05 bestDM 9.23e-06 ratio 1.20 split 1.02e-05 PMPS 2.3e-05 zero 0.017 pca {'COE2-EM': 0.023, 'COE2-LIN': 0.037, 'DM-PM-Q': 0.03, 'DM-RR': 0.118} reg {'COE2-EM': 0.184, 'COE2-LIN': 0.331, 'DM-PM-Q': 0.227, 'DM-RR': 1.094} mean {'COE2-EM': '5.25e-06', 'COE2-LIN': '1.46e-06', 'DM-PM-Q': '3.86e-06', 'Split-EM': '5.39e-06'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'DM-PM-Q': np.float64(0.0), 'PM-PS': np.float64(0.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 200 fp 9.235260799238939e-06 t 1.04 tlin 0.0172
+Power 8.0 win PM-PS EM 2.16e-06+-6.1e-07 LIN 2.19e-06 bestDM 1.88e-06 ratio 0.87 split 1.4e-06 PMPS 1.24e-06 zero 0.017 pca {'COE2-EM': 0.013, 'COE2-LIN': 0.014, 'DM-PM-Q': 0.012, 'DM-RR': 0.101} reg {'COE2-EM': 0.103, 'COE2-LIN': 0.148, 'DM-PM-Q': 0.076, 'DM-RR': 0.811} mean {'COE2-EM': '2.46e-06', 'COE2-LIN': '3.75e-07', 'DM-PM-Q': '1.37e-06', 'Split-EM': '1.07e-06'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'DM-PM-Q': np.float64(0.0), 'PM-PS': np.float64(0.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 17 probs 200 fp 2.137019700263379e-05 t 7.65 tlin 0.0152
+Covertype 0.5 win COE2-EM EM 0.128+-0.014 LIN 0.357 bestDM 0.169 ratio 1.32 split 0.437 PMPS 19 zero 0.621 pca {'COE2-EM': 0.687, 'COE2-LIN': 0.74, 'DM-PM-Q': 0.633, 'DM-RR': 0.543} reg {'COE2-EM': 7.821, 'COE2-LIN': 4.316, 'DM-PM-Q': 7.649, 'DM-RR': 5.58} mean {'COE2-EM': '2.25e-02', 'COE2-LIN': '6.33e-03', 'DM-PM-Q': '2.12e-02', 'Split-EM': '4.40e-03'} indef {'COE2-EM': np.float64(0.65), 'COE2-LIN': np.float64(1.0), 'DM-RR': np.float64(1.0), 'DM-PM-Q': np.float64(1.0), 'PM-PS': np.float64(1.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 1100 fp 1.150922030802512e-05 t 2.49 tlin 0.0081
+Covertype 1.0 win COE2-EM EM 0.0416+-0.0032 LIN 0.0955 bestDM 0.0514 ratio 1.24 split 0.23 PMPS 1.49 zero 0.621 pca {'COE2-EM': 0.312, 'COE2-LIN': 0.409, 'DM-PM-Q': 0.253, 'DM-RR': 0.311} reg {'COE2-EM': 27.196, 'COE2-LIN': 13.824, 'DM-PM-Q': 18.102, 'DM-RR': 31.977} mean {'COE2-EM': '6.70e-03', 'COE2-LIN': '1.39e-03', 'DM-PM-Q': '4.91e-03', 'Split-EM': '1.25e-03'} indef {'COE2-EM': np.float64(0.3), 'COE2-LIN': np.float64(1.0), 'DM-RR': np.float64(1.0), 'DM-PM-Q': np.float64(0.95), 'PM-PS': np.float64(1.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 1100 fp 9.788683575481696e-06 t 3.38 tlin 0.0074
+Covertype 2.0 win COE2-EM EM 0.00925+-0.00072 LIN 0.0155 bestDM 0.0105 ratio 1.13 split 0.0414 PMPS 0.118 zero 0.621 pca {'COE2-EM': 0.117, 'COE2-LIN': 0.142, 'DM-PM-Q': 0.14, 'DM-RR': 0.175} reg {'COE2-EM': 14.462, 'COE2-LIN': 23.961, 'DM-PM-Q': 75.094, 'DM-RR': 36.54} mean {'COE2-EM': '1.52e-03', 'COE2-LIN': '2.78e-04', 'DM-PM-Q': '1.20e-03', 'Split-EM': '2.93e-04'} indef {'COE2-EM': np.float64(0.1), 'COE2-LIN': np.float64(0.65), 'DM-RR': np.float64(0.8), 'DM-PM-Q': np.float64(0.65), 'PM-PS': np.float64(1.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 1100 fp 8.973789324424697e-06 t 6.01 tlin 0.0093
+Covertype 4.0 win DM-PM-Q EM 0.00266+-0.00025 LIN 0.00252 bestDM 0.00245 ratio 0.92 split 0.00535 PMPS 0.00846 zero 0.621 pca {'COE2-EM': 0.072, 'COE2-LIN': 0.063, 'DM-PM-Q': 0.066, 'DM-RR': 0.143} reg {'COE2-EM': 1.752, 'COE2-LIN': 105.0, 'DM-PM-Q': 126.633, 'DM-RR': 68.828} mean {'COE2-EM': '6.37e-04', 'COE2-LIN': '6.51e-05', 'DM-PM-Q': '3.01e-04', 'Split-EM': '9.85e-05'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.7), 'DM-RR': np.float64(0.9), 'DM-PM-Q': np.float64(0.7), 'PM-PS': np.float64(0.7)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 1100 fp 1.0751130700585182e-05 t 14.06 tlin 0.0084
+Covertype 8.0 win COE2-LIN EM 0.001+-9.2e-05 LIN 0.00097 bestDM 0.00147 ratio 1.46 split 0.00116 PMPS 0.00115 zero 0.621 pca {'COE2-EM': 0.04, 'COE2-LIN': 0.037, 'DM-PM-Q': 0.049, 'DM-RR': 0.147} reg {'COE2-EM': 1.498, 'COE2-LIN': 111.502, 'DM-PM-Q': 135.81, 'DM-RR': 84.194} mean {'COE2-EM': '4.32e-04', 'COE2-LIN': '3.35e-05', 'DM-PM-Q': '2.29e-04', 'Split-EM': '2.64e-05'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.65), 'DM-RR': np.float64(0.65), 'DM-PM-Q': np.float64(0.6), 'PM-PS': np.float64(0.45)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 143 probs 1100 fp 3.130802582090933e-05 t 54.82 tlin 0.0074
+MiniBooNE 0.5 win COE2-EM EM 0.0376+-0.0074 LIN 0.162 bestDM 0.0867 ratio 2.31 split 0.079 PMPS 8.42 zero 0.0895 pca {'COE2-EM': 0.923, 'COE2-LIN': 0.901, 'DM-PM-Q': 0.89, 'DM-RR': 0.91} reg {'COE2-EM': 12.637, 'COE2-LIN': 35.534, 'DM-PM-Q': 48.171, 'DM-RR': 50.756} mean {'COE2-EM': '1.37e-02', 'COE2-LIN': '7.63e-03', 'DM-PM-Q': '2.43e-02', 'Split-EM': '4.36e-03'} indef {'COE2-EM': np.float64(0.05), 'COE2-LIN': np.float64(1.0), 'DM-RR': np.float64(1.0), 'DM-PM-Q': np.float64(1.0), 'PM-PS': np.float64(1.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 420 fp 1.0215845662133469e-05 t 0.88 tlin 0.0055
+MiniBooNE 1.0 win COE2-EM EM 0.0123+-0.0023 LIN 0.0519 bestDM 0.0279 ratio 2.27 split 0.0398 PMPS 0.606 zero 0.0895 pca {'COE2-EM': 0.795, 'COE2-LIN': 0.873, 'DM-PM-Q': 0.915, 'DM-RR': 0.934} reg {'COE2-EM': 5.191, 'COE2-LIN': 80.198, 'DM-PM-Q': 32.338, 'DM-RR': 20.637} mean {'COE2-EM': '5.87e-03', 'COE2-LIN': '2.54e-03', 'DM-PM-Q': '5.83e-03', 'Split-EM': '1.23e-03'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.75), 'DM-RR': np.float64(0.4), 'DM-PM-Q': np.float64(0.3), 'PM-PS': np.float64(1.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 420 fp 9.559265755911222e-06 t 1.03 tlin 0.0055
+MiniBooNE 2.0 win COE2-EM EM 0.00287+-0.00053 LIN 0.00892 bestDM 0.00524 ratio 1.83 split 0.0101 PMPS 0.0505 zero 0.0895 pca {'COE2-EM': 0.748, 'COE2-LIN': 0.819, 'DM-PM-Q': 0.885, 'DM-RR': 0.882} reg {'COE2-EM': 2.881, 'COE2-LIN': 6.182, 'DM-PM-Q': 4.555, 'DM-RR': 7.625} mean {'COE2-EM': '1.21e-03', 'COE2-LIN': '3.81e-04', 'DM-PM-Q': '1.08e-03', 'Split-EM': '3.95e-04'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'DM-PM-Q': np.float64(0.0), 'PM-PS': np.float64(0.85)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 420 fp 8.865837199051323e-06 t 1.8 tlin 0.0057
+MiniBooNE 4.0 win COE2-EM EM 0.000511+-5.7e-05 LIN 0.00102 bestDM 0.000787 ratio 1.54 split 0.0011 PMPS 0.00259 zero 0.0895 pca {'COE2-EM': 0.656, 'COE2-LIN': 0.758, 'DM-PM-Q': 0.673, 'DM-RR': 0.884} reg {'COE2-EM': 1.173, 'COE2-LIN': 1.95, 'DM-PM-Q': 1.54, 'DM-RR': 6.707} mean {'COE2-EM': '4.02e-04', 'COE2-LIN': '9.26e-05', 'DM-PM-Q': '3.39e-04', 'Split-EM': '8.80e-05'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'DM-PM-Q': np.float64(0.0), 'PM-PS': np.float64(0.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 0 probs 420 fp 1.1544395985757595e-05 t 4.43 tlin 0.0053
+MiniBooNE 8.0 win Split-EM EM 0.000215+-3.1e-05 LIN 0.000218 bestDM 0.000165 ratio 0.77 split 0.000142 PMPS 0.000174 zero 0.0895 pca {'COE2-EM': 0.557, 'COE2-LIN': 0.629, 'DM-PM-Q': 0.528, 'DM-RR': 0.874} reg {'COE2-EM': 0.739, 'COE2-LIN': 0.823, 'DM-PM-Q': 0.669, 'DM-RR': 6.053} mean {'COE2-EM': '2.44e-04', 'COE2-LIN': '4.08e-05', 'DM-PM-Q': '1.73e-04', 'Split-EM': '2.92e-05'} indef {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'DM-PM-Q': np.float64(0.0), 'PM-PS': np.float64(0.0)} diagv {'COE2-EM': np.float64(0.0), 'COE2-LIN': np.float64(0.0), 'DM-RR': np.float64(0.0), 'PM-PS': np.float64(0.0)} cap 218 probs 420 fp 2.1135127478809003e-05 t 36.86 tlin 0.0062
+% attacks Adult normS2 0.1540458907299512
+1.0 clean {'COE2-EM': '0.0738', 'COE2-LIN': '0.162', 'Split-EM': '0.108', 'PM-PS': '2.76', 'DM-RR': '0.143', 'DM-PM-Q': '0.188'} chi2 FP 0.1
+   0.01|max {'COE2-EM': '0.109', 'COE2-LIN': '0.287', 'Split-EM': '0.347', 'PM-PS': '14.2', 'DM-RR': '0.182', 'DM-PM-Q': '0.417'} det 0.1 lin_delta 0.338 bound 1.6 maxratio 0.263
+   0.01|inflate {'COE2-EM': '0.0645', 'COE2-LIN': '0.248', 'Split-EM': '0.178', 'PM-PS': '12.7', 'DM-RR': '0.145', 'DM-PM-Q': '0.26'} det 0.1 lin_delta 0.362 bound 1.6 maxratio 0.257
+   0.01|deflate {'COE2-EM': '0.064', 'COE2-LIN': '0.237', 'Split-EM': '0.173', 'PM-PS': '6.25', 'DM-RR': '0.156', 'DM-PM-Q': '0.204'} det 0.1 lin_delta 0.339 bound 1.6 maxratio 0.232
+   0.01|concentrate {'COE2-EM': '0.0746', 'COE2-LIN': '1.21', 'Split-EM': '0.728', 'PM-PS': '5.56', 'DM-RR': '0.374', 'DM-PM-Q': '0.882'} det 1.0 lin_delta 1.3 bound 3.35 maxratio 0.420
+   0.05|max {'COE2-EM': '0.782', 'COE2-LIN': '2.09', 'Split-EM': '3.85', 'PM-PS': '34', 'DM-RR': '1.16', 'DM-PM-Q': '3.46'} det 0.1 lin_delta 1.42 bound 9.96 maxratio 0.152
+   0.05|inflate {'COE2-EM': '0.104', 'COE2-LIN': '2.69', 'Split-EM': '1.93', 'PM-PS': '34', 'DM-RR': '0.394', 'DM-PM-Q': '1.23'} det 0.1 lin_delta 1.72 bound 9.96 maxratio 0.176
+   0.05|deflate {'COE2-EM': '0.0804', 'COE2-LIN': '0.968', 'Split-EM': '1.22', 'PM-PS': '9.55', 'DM-RR': '0.243', 'DM-PM-Q': '0.394'} det 0.1 lin_delta 1.65 bound 9.96 maxratio 0.173
+   0.05|concentrate {'COE2-EM': '0.078', 'COE2-LIN': '3.53', 'Split-EM': '2.53', 'PM-PS': '5.75', 'DM-RR': '1.84', 'DM-PM-Q': '3.57'} det 1.0 lin_delta 4.19 bound 16.8 maxratio 0.266
+   0.1|max {'COE2-EM': '2.36', 'COE2-LIN': '4.65', 'Split-EM': '7.93', 'PM-PS': '34', 'DM-RR': '3.79', 'DM-PM-Q': '8.94'} det 0.1 lin_delta 2.51 bound 25 maxratio 0.106
+   0.1|inflate {'COE2-EM': '0.131', 'COE2-LIN': '10.3', 'Split-EM': '5.92', 'PM-PS': '34', 'DM-RR': '1.23', 'DM-PM-Q': '4.35'} det 0.1 lin_delta 3.39 bound 25 maxratio 0.139
+   0.1|deflate {'COE2-EM': '0.0913', 'COE2-LIN': '3.09', 'Split-EM': '3.42', 'PM-PS': '9.69', 'DM-RR': '0.437', 'DM-PM-Q': '0.96'} det 0.1 lin_delta 3.29 bound 25 maxratio 0.134
+   0.1|concentrate {'COE2-EM': '0.078', 'COE2-LIN': '3.53', 'Split-EM': '3.28', 'PM-PS': '5.71', 'DM-RR': '2.93', 'DM-PM-Q': '3.58'} det 1.0 lin_delta 5.8 bound 38 maxratio 0.161
+4.0 clean {'COE2-EM': '0.00678', 'COE2-LIN': '0.00712', 'Split-EM': '0.00803', 'PM-PS': '0.0195', 'DM-RR': '0.0351', 'DM-PM-Q': '0.0094'} chi2 FP 0.0
+   0.01|max {'COE2-EM': '0.0184', 'COE2-LIN': '0.019', 'Split-EM': '0.0433', 'PM-PS': '0.142', 'DM-RR': '0.0523', 'DM-PM-Q': '0.0295'} det 0.0 lin_delta 0.114 bound 0.448 maxratio 0.296
+   0.01|inflate {'COE2-EM': '0.00904', 'COE2-LIN': '0.0131', 'Split-EM': '0.0198', 'PM-PS': '0.089', 'DM-RR': '0.0401', 'DM-PM-Q': '0.0138'} det 0.0 lin_delta 0.0916 bound 0.448 maxratio 0.219
+   0.01|deflate {'COE2-EM': '0.00823', 'COE2-LIN': '0.015', 'Split-EM': '0.0249', 'PM-PS': '0.0799', 'DM-RR': '0.0364', 'DM-PM-Q': '0.0149'} det 0.0 lin_delta 0.0827 bound 0.448 maxratio 0.201
+   0.01|concentrate {'COE2-EM': '0.00777', 'COE2-LIN': '0.102', 'Split-EM': '0.137', 'PM-PS': '0.546', 'DM-RR': '0.116', 'DM-PM-Q': '0.125'} det 1.0 lin_delta 0.322 bound 0.836 maxratio 0.418
+   0.05|max {'COE2-EM': '0.204', 'COE2-LIN': '0.254', 'Split-EM': '0.847', 'PM-PS': '2.89', 'DM-RR': '0.358', 'DM-PM-Q': '0.467'} det 0.0 lin_delta 0.503 bound 2.45 maxratio 0.215
+   0.05|inflate {'COE2-EM': '0.0273', 'COE2-LIN': '0.186', 'Split-EM': '0.39', 'PM-PS': '1.8', 'DM-RR': '0.14', 'DM-PM-Q': '0.146'} det 0.0 lin_delta 0.436 bound 2.45 maxratio 0.187
+   0.05|deflate {'COE2-EM': '0.0246', 'COE2-LIN': '0.102', 'Split-EM': '0.229', 'PM-PS': '0.748', 'DM-RR': '0.0734', 'DM-PM-Q': '0.0653'} det 0.0 lin_delta 0.402 bound 2.45 maxratio 0.171
+   0.05|concentrate {'COE2-EM': '0.0128', 'COE2-LIN': '0.769', 'Split-EM': '0.776', 'PM-PS': '3.42', 'DM-RR': '0.494', 'DM-PM-Q': '0.675'} det 1.0 lin_delta 1.03 bound 3.63 maxratio 0.294
+   0.1|max {'COE2-EM': '0.713', 'COE2-LIN': '0.84', 'Split-EM': '2.59', 'PM-PS': '10.2', 'DM-RR': '1.16', 'DM-PM-Q': '1.6'} det 0.0 lin_delta 0.918 bound 5.47 maxratio 0.173
+   0.1|inflate {'COE2-EM': '0.0557', 'COE2-LIN': '0.728', 'Split-EM': '1.34', 'PM-PS': '7.01', 'DM-RR': '0.41', 'DM-PM-Q': '0.568'} det 0.0 lin_delta 0.863 bound 5.47 maxratio 0.163
+   0.1|deflate {'COE2-EM': '0.0498', 'COE2-LIN': '0.296', 'Split-EM': '0.66', 'PM-PS': '2.77', 'DM-RR': '0.127', 'DM-PM-Q': '0.141'} det 0.0 lin_delta 0.804 bound 5.47 maxratio 0.152
+   0.1|concentrate {'COE2-EM': '0.0157', 'COE2-LIN': '1.6', 'Split-EM': '1.39', 'PM-PS': '3.42', 'DM-RR': '0.76', 'DM-PM-Q': '1.08'} det 1.0 lin_delta 1.45 bound 7.07 maxratio 0.208
+% attacks Power normS2 0.016962384117333994
+1.0 clean {'COE2-EM': '0.000225', 'COE2-LIN': '0.000852', 'Split-EM': '0.000625', 'PM-PS': '0.00745', 'DM-RR': '0.000473', 'DM-PM-Q': '0.000296'} chi2 FP 0.0
+   0.01|max {'COE2-EM': '0.00915', 'COE2-LIN': '0.0168', 'Split-EM': '0.0842', 'PM-PS': '4.02', 'DM-RR': '0.0067', 'DM-PM-Q': '0.0189'} det 0.0 lin_delta 0.126 bound 0.581 maxratio 0.218
+   0.01|inflate {'COE2-EM': '0.000539', 'COE2-LIN': '0.0418', 'Split-EM': '0.074', 'PM-PS': '4.21', 'DM-RR': '0.00614', 'DM-PM-Q': '0.0176'} det 0.0 lin_delta 0.21 bound 0.581 maxratio 0.365
+   0.01|deflate {'COE2-EM': '0.000531', 'COE2-LIN': '0.0176', 'Split-EM': '0.0478', 'PM-PS': '1.69', 'DM-RR': '0.00407', 'DM-PM-Q': '0.00674'} det 0.0 lin_delta 0.21 bound 0.581 maxratio 0.367
+   0.01|concentrate {'COE2-EM': '0.000246', 'COE2-LIN': '0.252', 'Split-EM': '0.189', 'PM-PS': '3.68', 'DM-RR': '0.0777', 'DM-PM-Q': '0.223'} det 1.0 lin_delta 0.64 bound 1.44 maxratio 0.448
+   0.05|max {'COE2-EM': '0.21', 'COE2-LIN': '0.352', 'Split-EM': '0.805', 'PM-PS': '15.6', 'DM-RR': '0.129', 'DM-PM-Q': '0.318'} det 0.0 lin_delta 0.591 bound 4.07 maxratio 0.147
+   0.05|inflate {'COE2-EM': '0.000719', 'COE2-LIN': '0.896', 'Split-EM': '1.18', 'PM-PS': '15.6', 'DM-RR': '0.118', 'DM-PM-Q': '0.332'} det 0.0 lin_delta 1.05 bound 4.07 maxratio 0.259
+   0.05|deflate {'COE2-EM': '0.00072', 'COE2-LIN': '0.345', 'Split-EM': '0.76', 'PM-PS': '4.86', 'DM-RR': '0.0366', 'DM-PM-Q': '0.105'} det 0.0 lin_delta 1.05 bound 4.07 maxratio 0.257
+   0.05|concentrate {'COE2-EM': '0.000258', 'COE2-LIN': '3.67', 'Split-EM': '1.82', 'PM-PS': '3.68', 'DM-RR': '0.845', 'DM-PM-Q': '2.56'} det 1.0 lin_delta 2.55 bound 7.9 maxratio 0.323
+   0.1|max {'COE2-EM': '0.566', 'COE2-LIN': '1.37', 'Split-EM': '1.5', 'PM-PS': '15.6', 'DM-RR': '0.39', 'DM-PM-Q': '0.719'} det 0.0 lin_delta 1.17 bound 11.1 maxratio 0.106
+   0.1|inflate {'COE2-EM': '0.000736', 'COE2-LIN': '3.54', 'Split-EM': '3.62', 'PM-PS': '15.6', 'DM-RR': '0.429', 'DM-PM-Q': '1.29'} det 0.0 lin_delta 2.09 bound 11.1 maxratio 0.190
+   0.1|deflate {'COE2-EM': '0.000736', 'COE2-LIN': '1.37', 'Split-EM': '2.46', 'PM-PS': '4.86', 'DM-RR': '0.137', 'DM-PM-Q': '0.414'} det 0.0 lin_delta 2.09 bound 11.1 maxratio 0.189
+   0.1|concentrate {'COE2-EM': '0.000268', 'COE2-LIN': '3.68', 'Split-EM': '2.95', 'PM-PS': '3.68', 'DM-RR': '1.73', 'DM-PM-Q': '3.67'} det 1.0 lin_delta 4.06 bound 18.6 maxratio 0.218
+4.0 clean {'COE2-EM': '6.37e-06', 'COE2-LIN': '9.95e-06', 'Split-EM': '1.15e-05', 'PM-PS': '2.79e-05', 'DM-RR': '0.000114', 'DM-PM-Q': '1.26e-05'} chi2 FP 0.0
+   0.01|max {'COE2-EM': '0.00094', 'COE2-LIN': '0.00127', 'Split-EM': '0.00586', 'PM-PS': '0.0265', 'DM-RR': '0.00143', 'DM-PM-Q': '0.00231'} det 0.0 lin_delta 0.0355 bound 0.135 maxratio 0.266
+   0.01|inflate {'COE2-EM': '3.02e-05', 'COE2-LIN': '0.00262', 'Split-EM': '0.00684', 'PM-PS': '0.0289', 'DM-RR': '0.00126', 'DM-PM-Q': '0.00209'} det 0.0 lin_delta 0.0511 bound 0.135 maxratio 0.380
+   0.01|deflate {'COE2-EM': '4.81e-05', 'COE2-LIN': '0.00256', 'Split-EM': '0.0067', 'PM-PS': '0.0182', 'DM-RR': '0.00156', 'DM-PM-Q': '0.00193'} det 0.0 lin_delta 0.0505 bound 0.135 maxratio 0.378
+   0.01|concentrate {'COE2-EM': '9.03e-05', 'COE2-LIN': '0.0219', 'Split-EM': '0.025', 'PM-PS': '0.106', 'DM-RR': '0.0226', 'DM-PM-Q': '0.032'} det 1.0 lin_delta 0.154 bound 0.337 maxratio 0.464
+   0.05|max {'COE2-EM': '0.0313', 'COE2-LIN': '0.0298', 'Split-EM': '0.0908', 'PM-PS': '0.582', 'DM-RR': '0.0328', 'DM-PM-Q': '0.0503'} det 0.0 lin_delta 0.173 bound 0.813 maxratio 0.214
+   0.05|inflate {'COE2-EM': '0.000182', 'COE2-LIN': '0.0639', 'Split-EM': '0.126', 'PM-PS': '0.698', 'DM-RR': '0.0306', 'DM-PM-Q': '0.0472'} det 0.0 lin_delta 0.255 bound 0.813 maxratio 0.315
+   0.05|deflate {'COE2-EM': '0.000262', 'COE2-LIN': '0.0299', 'Split-EM': '0.085', 'PM-PS': '0.389', 'DM-RR': '0.0105', 'DM-PM-Q': '0.0144'} det 0.0 lin_delta 0.253 bound 0.813 maxratio 0.314
+   0.05|concentrate {'COE2-EM': '0.000919', 'COE2-LIN': '0.266', 'Split-EM': '0.251', 'PM-PS': '1.85', 'DM-RR': '0.198', 'DM-PM-Q': '0.304'} det 1.0 lin_delta 0.615 bound 1.61 maxratio 0.385
+   0.1|max {'COE2-EM': '0.114', 'COE2-LIN': '0.113', 'Split-EM': '0.255', 'PM-PS': '2.02', 'DM-RR': '0.118', 'DM-PM-Q': '0.174'} det 0.0 lin_delta 0.336 bound 1.97 maxratio 0.172
+   0.1|inflate {'COE2-EM': '0.000544', 'COE2-LIN': '0.243', 'Split-EM': '0.423', 'PM-PS': '2.75', 'DM-RR': '0.106', 'DM-PM-Q': '0.16'} det 0.0 lin_delta 0.509 bound 1.97 maxratio 0.261
+   0.1|deflate {'COE2-EM': '0.000708', 'COE2-LIN': '0.111', 'Split-EM': '0.281', 'PM-PS': '1.55', 'DM-RR': '0.0326', 'DM-PM-Q': '0.0488'} det 0.0 lin_delta 0.506 bound 1.97 maxratio 0.259
+   0.1|concentrate {'COE2-EM': '0.00205', 'COE2-LIN': '0.711', 'Split-EM': '0.624', 'PM-PS': '3.67', 'DM-RR': '0.401', 'DM-PM-Q': '0.619'} det 1.0 lin_delta 0.986 bound 3.28 maxratio 0.302
+% queries Adult {'name': 'Adult', 'N': 32561, 'n_queries': 30, 'q_mean': 0.059336834454306285}
+1.0 {'COE2-EM': ('0.0816', '0.0619', '0.187'), 'DM-RR-ext': ('0.28', '0.0277', '0.088'), 'DM-PM-Q-ext': ('0.223', '0.0312', '0.099')}
+2.0 {'COE2-EM': ('0.0339', '0.0476', '0.184'), 'DM-RR-ext': ('0.129', '0.0141', '0.045'), 'DM-PM-Q-ext': ('0.0673', '0.0176', '0.060')}
+4.0 {'COE2-EM': ('0.00587', '0.0312', '0.166'), 'DM-RR-ext': ('0.0806', '0.0082', '0.025'), 'DM-PM-Q-ext': ('0.0205', '0.0112', '0.037')}
+% queries Power {'name': 'Power', 'N': 2008295, 'n_queries': 12, 'q_mean': 0.17782808302565112}
+1.0 {'COE2-EM': ('0.000163', '0.0138', '0.039'), 'DM-RR-ext': ('0.00102', '0.0027', '0.007'), 'DM-PM-Q-ext': ('0.000725', '0.0039', '0.009')}
+2.0 {'COE2-EM': ('3.32e-05', '0.0093', '0.033'), 'DM-RR-ext': ('0.000321', '0.0016', '0.004'), 'DM-PM-Q-ext': ('0.000157', '0.0020', '0.005')}
+4.0 {'COE2-EM': ('8.59e-06', '0.0066', '0.021'), 'DM-RR-ext': ('0.00022', '0.0012', '0.003'), 'DM-PM-Q-ext': ('1.81e-05', '0.0013', '0.003')}
+% queries MiniBooNE {'name': 'MiniBooNE', 'N': 127002, 'n_queries': 30, 'q_mean': 0.1538162128680388}
+1.0 {'COE2-EM': ('0.0131', '0.0384', '0.113'), 'DM-RR-ext': ('0.0562', '0.0161', '0.048'), 'DM-PM-Q-ext': ('0.0522', '0.0205', '0.059')}
+2.0 {'COE2-EM': ('0.00292', '0.0198', '0.065'), 'DM-RR-ext': ('0.031', '0.0095', '0.030'), 'DM-PM-Q-ext': ('0.0102', '0.0113', '0.032')}
+4.0 {'COE2-EM': ('0.000478', '0.0099', '0.030'), 'DM-RR-ext': ('0.0156', '0.0061', '0.018'), 'DM-PM-Q-ext': ('0.00191', '0.0070', '0.021')}
+% ablation Adult
+1.0 full fro2 0.0809 mean 0.0142 evals 4883 time 1.38 cap 0.00 diff None none 0.0809 psd 0.0809 K 0.0809 indef 0.00
+1.0 free-margins fro2 0.0856 mean 0.0142 evals 3923 time 0.22 cap 0.00 diff 0.04272059441408855 none 0.0861 psd 0.0856 K 0.0856 indef 0.20
+1.0 c0=1e-4 fro2 0.0864 mean 0.0144 evals 6936 time 1.97 cap 0.00 diff 0.009597276838598089 none 0.0872 psd 0.0864 K 0.0864 indef 0.20
+1.0 c0=0.1 fro2 0.073 mean 0.0162 evals 3448 time 1.17 cap 0.00 diff 0.044320535828482104 none 0.073 psd 0.073 K 0.073 indef 0.00
+1.0 plain-EM fro2 0.0809 mean 0.0142 evals 106751 time 26.62 cap 0.00 diff 0.0003358708188580332 none 0.0809 psd 0.0809 K 0.0809 indef 0.00
+4.0 full fro2 0.00813 mean 0.00283 evals 8633 time 3.10 cap 0.00 diff None none 0.00813 psd 0.00813 K 0.00813 indef 0.00
+4.0 free-margins fro2 0.00768 mean 0.00283 evals 6582 time 0.38 cap 0.00 diff 0.010465051914581365 none 0.00768 psd 0.00768 K 0.00768 indef 0.00
+4.0 c0=1e-4 fro2 0.00796 mean 0.00277 evals 13913 time 4.04 cap 0.00 diff 0.0011751401657279868 none 0.00796 psd 0.00796 K 0.00796 indef 0.00
+4.0 c0=0.1 fro2 0.00977 mean 0.00331 evals 5057 time 1.79 cap 0.00 diff 0.008223723091275783 none 0.00977 psd 0.00977 K 0.00977 indef 0.00
+4.0 plain-EM fro2 0.00813 mean 0.00283 evals 46230 time 9.99 cap 0.00 diff 1.3677698531364135e-05 none 0.00813 psd 0.00813 K 0.00813 indef 0.00
+% ablation Power
+1.0 full fro2 0.000171 mean 7.64e-05 evals 1519 time 0.41 cap 0.00 diff None none 0.000171 psd 0.000171 K 0.000171 indef 0.00
+1.0 free-margins fro2 0.000179 mean 7.64e-05 evals 1797 time 0.08 cap 0.00 diff 0.0017476281498298052 none 0.000179 psd 0.000179 K 0.000179 indef 0.00
+1.0 c0=1e-4 fro2 0.000178 mean 8.35e-05 evals 3657 time 1.11 cap 0.00 diff 0.0019008523293809862 none 0.000178 psd 0.000178 K 0.000178 indef 0.00
+1.0 c0=0.1 fro2 0.000456 mean 0.000121 evals 1146 time 0.24 cap 0.00 diff 0.006659839355371832 none 0.000456 psd 0.000456 K 0.000456 indef 0.00
+1.0 plain-EM fro2 0.000171 mean 7.62e-05 evals 109686 time 49.60 cap 0.00 diff 0.0002087066415901917 none 0.000171 psd 0.000171 K 0.000171 indef 0.00
+4.0 full fro2 5.34e-06 mean 3.55e-06 evals 3369 time 0.99 cap 0.00 diff None none 5.34e-06 psd 5.34e-06 K 5.34e-06 indef 0.00
+4.0 free-margins fro2 5.7e-06 mean 3.55e-06 evals 3909 time 0.20 cap 0.00 diff 0.000419360863467216 none 5.7e-06 psd 5.7e-06 K 5.7e-06 indef 0.00
+4.0 c0=1e-4 fro2 5.01e-06 mean 3.65e-06 evals 3372 time 0.92 cap 0.00 diff 0.00018103690042678335 none 5.01e-06 psd 5.01e-06 K 5.01e-06 indef 0.00
+4.0 c0=0.1 fro2 1.03e-05 mean 4.75e-06 evals 3821 time 1.22 cap 0.00 diff 0.0008257637926037516 none 1.03e-05 psd 1.03e-05 K 1.03e-05 indef 0.00
+4.0 plain-EM fro2 5.34e-06 mean 3.56e-06 evals 39428 time 12.25 cap 0.00 diff 5.788293487036036e-06 none 5.34e-06 psd 5.34e-06 K 5.34e-06 indef 0.00
+% shift {'Adult|matched': {'N': 32561, 'ref_size': 16281, 'clip_frac': 0.0048319564304945585, 'floor_orig_rel': 0.016888450705441146}, 'Adult|shifted': {'N': 32561, 'ref_size': 6960, 'clip_frac': 0.10601639998771537, 'floor_orig_rel': 0.3527585683065143}, 'Covertype|matched': {'N': 569392, 'ref_size': 11620, 'clip_frac': 0.0090143521510664, 'floor_orig_rel': 0.023819208038351955}, 'Covertype|shifted': {'N': 569392, 'ref_size': 11620, 'clip_frac': 0.022287281872593923, 'floor_orig_rel': 0.09495361093790713}}
+Adult|matched 1.0 {'COE2-EM': ('0.072', '0.678'), 'COE2-LIN': ('0.175', '1.128'), 'DM-PM-Q': ('0.14', '1.010'), 'DM-RR': ('0.141', '0.954')}
+Adult|matched 4.0 {'COE2-EM': ('0.00748', '0.212'), 'COE2-LIN': ('0.00832', '0.231'), 'DM-PM-Q': ('0.0106', '0.249'), 'DM-RR': ('0.041', '0.546')}
+Adult|shifted 1.0 {'COE2-EM': ('0.133', '0.728'), 'COE2-LIN': ('0.189', '0.875'), 'DM-PM-Q': ('0.154', '0.805'), 'DM-RR': ('0.168', '0.842')}
+Adult|shifted 4.0 {'COE2-EM': ('0.00979', '0.398'), 'COE2-LIN': ('0.00895', '0.388'), 'DM-PM-Q': ('0.0187', '0.422'), 'DM-RR': ('0.0388', '0.551')}
+Covertype|matched 1.0 {'COE2-EM': ('0.0397', '0.290'), 'COE2-LIN': ('0.0799', '0.395'), 'DM-PM-Q': ('0.0492', '0.320'), 'DM-RR': ('0.0525', '0.329')}
+Covertype|matched 4.0 {'COE2-EM': ('0.00227', '0.076'), 'COE2-LIN': ('0.00239', '0.072'), 'DM-PM-Q': ('0.00268', '0.076'), 'DM-RR': ('0.0147', '0.178')}
+Covertype|shifted 1.0 {'COE2-EM': ('0.042', '0.266'), 'COE2-LIN': ('0.0894', '0.358'), 'DM-PM-Q': ('0.0493', '0.270'), 'DM-RR': ('0.0596', '0.300')}
+Covertype|shifted 4.0 {'COE2-EM': ('0.00261', '0.116'), 'COE2-LIN': ('0.00254', '0.111'), 'DM-PM-Q': ('0.00297', '0.113'), 'DM-RR': ('0.013', '0.164')}
+% dim {'MiniBooNE|2': {'explained': 0.35292657632407176, 'd': 2}, 'MiniBooNE|4': {'explained': 0.5464710099316878, 'd': 4}, 'MiniBooNE|6': {'explained': 0.6465352614997575, 'd': 6}, 'MiniBooNE|8': {'explained': 0.707009502350511, 'd': 8}, 'MiniBooNE|10': {'explained': 0.7532204389244499, 'd': 10}, 'MiniBooNE|none': {'explained': 1.0, 'd': 50}, 'Covertype|2': {'explained': 0.4748391884667358, 'd': 2}, 'Covertype|4': {'explained': 0.7544000452224575, 'd': 4}, 'Covertype|6': {'explained': 0.8866182817607174, 'd': 6}, 'Covertype|8': {'explained': 0.9688547563716569, 'd': 8}, 'Covertype|none': {'explained': 1.0, 'd': 10}}
+MiniBooNE|2 1.0 {'floor': '0.556', 'COE2-EM': '0.558', 'COE2-LIN': '0.561', 'DM-PM-Q': '0.562', 'DM-RR': '0.563'}
+MiniBooNE|2 4.0 {'floor': '0.556', 'COE2-EM': '0.556', 'COE2-LIN': '0.556', 'DM-PM-Q': '0.556', 'DM-RR': '0.559'}
+MiniBooNE|4 1.0 {'floor': '0.339', 'COE2-EM': '0.387', 'COE2-LIN': '0.507', 'DM-PM-Q': '0.408', 'DM-RR': '0.445'}
+MiniBooNE|4 4.0 {'floor': '0.339', 'COE2-EM': '0.341', 'COE2-LIN': '0.342', 'DM-PM-Q': '0.342', 'DM-RR': '0.374'}
+MiniBooNE|6 1.0 {'floor': '0.246', 'COE2-EM': '0.386', 'COE2-LIN': '0.699', 'DM-PM-Q': '0.511', 'DM-RR': '0.601'}
+MiniBooNE|6 4.0 {'floor': '0.246', 'COE2-EM': '0.253', 'COE2-LIN': '0.259', 'DM-PM-Q': '0.257', 'DM-RR': '0.398'}
+MiniBooNE|8 1.0 {'floor': '0.202', 'COE2-EM': '0.531', 'COE2-LIN': '0.919', 'DM-PM-Q': '0.691', 'DM-RR': '0.717'}
+MiniBooNE|8 4.0 {'floor': '0.202', 'COE2-EM': '0.225', 'COE2-LIN': '0.245', 'DM-PM-Q': '0.231', 'DM-RR': '0.418'}
+MiniBooNE|10 1.0 {'floor': '0.175', 'COE2-EM': '0.574', 'COE2-LIN': '1.241', 'DM-PM-Q': '0.822', 'DM-RR': '0.748'}
+MiniBooNE|10 4.0 {'floor': '0.175', 'COE2-EM': '0.216', 'COE2-LIN': '0.266', 'DM-PM-Q': '0.228', 'DM-RR': '0.456'}
+MiniBooNE|none 1.0 {'floor': '0.043', 'COE2-LIN': '4.792', 'DM-PM-Q': '3.271', 'DM-RR': '3.572'}
+MiniBooNE|none 4.0 {'floor': '0.043', 'COE2-LIN': '0.823', 'DM-PM-Q': '0.757', 'DM-RR': '1.740'}
+Covertype|2 1.0 {'floor': '0.574', 'COE2-EM': '0.575', 'COE2-LIN': '0.574', 'DM-PM-Q': '0.576', 'DM-RR': '0.577'}
+Covertype|2 4.0 {'floor': '0.574', 'COE2-EM': '0.574', 'COE2-LIN': '0.574', 'DM-PM-Q': '0.574', 'DM-RR': '0.574'}
+Covertype|4 1.0 {'floor': '0.282', 'COE2-EM': '0.306', 'COE2-LIN': '0.362', 'DM-PM-Q': '0.315', 'DM-RR': '0.336'}
+Covertype|4 4.0 {'floor': '0.282', 'COE2-EM': '0.282', 'COE2-LIN': '0.283', 'DM-PM-Q': '0.283', 'DM-RR': '0.297'}
+Covertype|6 1.0 {'floor': '0.163', 'COE2-EM': '0.237', 'COE2-LIN': '0.437', 'DM-PM-Q': '0.298', 'DM-RR': '0.328'}
+Covertype|6 4.0 {'floor': '0.163', 'COE2-EM': '0.165', 'COE2-LIN': '0.169', 'DM-PM-Q': '0.168', 'DM-RR': '0.227'}
+Covertype|8 1.0 {'floor': '0.078', 'COE2-EM': '0.248', 'COE2-LIN': '0.522', 'DM-PM-Q': '0.375', 'DM-RR': '0.402'}
+Covertype|8 4.0 {'floor': '0.078', 'COE2-EM': '0.092', 'COE2-LIN': '0.106', 'DM-PM-Q': '0.102', 'DM-RR': '0.202'}
+Covertype|none 1.0 {'floor': '0.024', 'COE2-EM': '0.266', 'COE2-LIN': '0.406', 'DM-PM-Q': '0.312', 'DM-RR': '0.358'}
+Covertype|none 4.0 {'floor': '0.024', 'COE2-EM': '0.077', 'COE2-LIN': '0.071', 'DM-PM-Q': '0.077', 'DM-RR': '0.182'}
+% runtime
+{
+"N_sweep": [
+{
+"N": 10000,
+"client": {
+"t_client": 0.0008537730000170995,
+"per_user_us": 0.08537730000170995,
+"file": "/tmp/coe2_rt/rep_10000_4_2.0.npz"
+},
+"count": {
+"t_count": 8.920199979911558e-05,
+"t_solve": 1.1597613220001222,
+"t_load": 0.006178967999858287,
+"evals": 4592,
+"rss": 4.01953125
+},
+"lin": {
+"t_count": 0.0001073270000233606,
+"t_solve": 0.014154777000385366,
+"rss": 10.37890625
+},
+"report": {
+"t_solve": 16.651452534000327,
+"evals": 4631,
+"rss": 18.03125,
+"measured": true
+},
+"max_abs_diff": 4.2709069498960556e-07,
+"report_projected": {
+"t_pair_eval": 0.004688579999992726,
+"t_total": 21.529959359966597,
+"measured": false
+}
+},
+{
+"N": 100000,
+"client": {
+"t_client": 0.006664754999746947,
+"per_user_us": 0.06664754999746947,
+"file": "/tmp/coe2_rt/rep_100000_4_2.0.npz"
+},
+"count": {
+"t_count": 0.0006337840000014694,
+"t_solve": 0.6238850260001527,
+"t_load": 0.005965167999875121,
+"evals": 3467,
+"rss": 4.7109375
+},
+"lin": {
+"t_count": 0.0006396919998223893,
+"t_solve": 0.010536012000102346,
+"rss": 11.796875
+},
+"report": {
+"t_solve": 200.15173820000018,
+"evals": 3488,
+"rss": 86.33984375,
+"measured": true
+},
+"max_abs_diff": 9.921525116413435e-07,
+"report_projected": {
+"t_pair_eval": 0.06548777025000163,
+"t_total": 227.04609945675566,
+"measured": false
+}
+},
+{
+"N": 1000000,
+"client": {
+"t_client": 0.08777567300012379,
+"per_user_us": 0.08777567300012379,
+"file": "/tmp/coe2_rt/rep_1000000_4_2.0.npz"
+},
+"count": {
+"t_count": 0.005372662999889144,
+"t_solve": 0.4261203529999875,
+"t_load": 0.011023623000255611,
+"evals": 2135,
+"rss": 26.99609375
+},
+"lin": {
+"t_count": 0.005870145999779197,
+"t_solve": 0.009777780000149505,
+"rss": 28.11328125
+},
+"report_projected": {
+"t_pair_eval": 0.7880811907500629,
+"t_total": 1682.5533422513843,
+"measured": false
+}
+},
+{
+"N": 2000000,
+"client": {
+"t_client": 0.2083820149996427,
+"per_user_us": 0.10419100749982135,
+"file": "/tmp/coe2_rt/rep_2000000_4_2.0.npz"
+},
+"count": {
+"t_count": 0.011337083999933384,
+"t_solve": 0.4006974980002269,
+"t_load": 0.01597934900019027,
+"evals": 2018,
+"rss": 51.7265625
+},
+"lin": {
+"t_count": 0.012631430000055843,
+"t_solve": 0.011041470999771263,
+"rss": 52.99609375
+},
+"report_projected": {
+"t_pair_eval": 1.6811552915000902,
+"t_total": 3392.571378247182,
+"measured": false
+}
+}
+],
+"d_sweep": [
+{
+"d": 3,
+"t_count": 0.0007926060002318991,
+"t_solve": 0.2544943739999326,
+"evals": 1587,
+"t_lin": 0.010748615999546018,
+"rss": 5.3046875
+},
+{
+"d": 6,
+"t_count": 0.0008059390002017608,
+"t_solve": 2.1427368129998285,
+"evals": 9846,
+"t_lin": 0.011303419999876496,
+"rss": 5.28515625
+},
+{
+"d": 8,
+"t_count": 0.0008129390002977743,
+"t_solve": 4.530742519999876,
+"evals": 19506,
+"t_lin": 0.011349272000188648,
+"rss": 5.31640625
+},
+{
+"d": 10,
+"t_count": 0.0008266720001302019,
+"t_solve": 8.098668105999877,
+"evals": 32354,
+"t_lin": 0.014445917000102781,
+"rss": 5.29296875
+},
+{
+"d": 12,
+"t_count": 0.00096121199976551,
+"t_solve": 14.372171457999684,
+"evals": 51150,
+"t_lin": 0.011293352999928175,
+"rss": 5.1796875
+}
+],
+"G_sweep": [
+{
+"eps": 2.0,
+"G": 16,
+"t_solve": 0.09715802400023676,
+"evals": 1019,
+"fro2": 2.8042337981672143e-05,
+"rss": 0.0
+},
+{
+"eps": 2.0,
+"G": 24,
+"t_solve": 0.22874237899986838,
+"evals": 1322,
+"fro2": 2.582428233925514e-05,
+"rss": 0.0
+},
+{
+"eps": 2.0,
+"G": 32,
+"t_solve": 0.6594749480000246,
+"evals": 2186,
+"fro2": 2.6864394192329036e-05,
+"rss": 0.0
+},
+{
+"eps": 2.0,
+"G": 48,
+"t_solve": 0.9052563959999134,
+"evals": 2690,
+"fro2": 2.520010148830289e-05,
+"rss": 0.0
+},
+{
+"eps": 2.0,
+"G": 64,
+"t_solve": 2.2468121550000433,
+"evals": 4751,
+"fro2": 2.74577739437788e-05,
+"rss": 0.0
+},
+{
+"eps": 8.0,
+"G": 16,
+"t_solve": 0.2911414010000044,
+"evals": 1457,
+"fro2": 0.0006634255487948234,
+"rss": 0.0
+},
+{
+"eps": 8.0,
+"G": 24,
+"t_solve": 0.9877235549997749,
+"evals": 2024,
+"fro2": 8.207939992096745e-05,
+"rss": 0.0
+},
+{
+"eps": 8.0,
+"G": 32,
+"t_solve": 0.6791521479999574,
+"evals": 2246,
+"fro2": 4.7979489918876395e-06,
+"rss": 0.0
+},
+{
+"eps": 8.0,
+"G": 48,
+"t_solve": 1.385300073000053,
+"evals": 2738,
+"fro2": 2.085157782908469e-06,
+"rss": 0.0
+},
+{
+"eps": 8.0,
+"G": 64,
+"t_solve": 1.8700905880000391,
+"evals": 2732,
+"fro2": 2.071753501412904e-06,
+"rss": 0.0
+}
+],
+"exact": [
+{
+"N": 10000,
+"evals_per_problem": 200,
+"t_count_level": 0.45551345300009416,
+"t_report_level": 4.210239678000107,
+"max_abs_diff": 9.506805065395696e-14
+}
+]
+}
+% bits Adult
+1.0 2 8 {'COE2-EM': '0.0772', 'COE2-LIN': '0.156', 'DM-PM-Q': '0.14', 'Split-EM': '0.111'}
+1.0 3 9 {'COE2-EM': '0.136', 'COE2-LIN': '0.152', 'DM-PM-Q': '0.197', 'Split-EM': '0.113'}
+1.0 4 10 {'COE2-EM': '0.0617', 'COE2-LIN': '0.187', 'DM-PM-Q': '0.13', 'Split-EM': '0.0971'}
+1.0 5 11 {'COE2-EM': '0.0948', 'COE2-LIN': '0.172', 'DM-PM-Q': '0.155', 'Split-EM': '0.116'}
+1.0 6 12 {'COE2-EM': '0.0742', 'COE2-LIN': '0.162', 'DM-PM-Q': '0.14', 'Split-EM': '0.115'}
+1.0 8 14 {'COE2-EM': '0.0749', 'COE2-LIN': '0.182', 'DM-PM-Q': '0.149', 'Split-EM': '0.117'}
+4.0 2 8 {'COE2-EM': '0.0138', 'COE2-LIN': '0.0529', 'DM-PM-Q': '0.07', 'Split-EM': '0.0119'}
+4.0 3 9 {'COE2-EM': '0.00556', 'COE2-LIN': '0.0103', 'DM-PM-Q': '0.0108', 'Split-EM': '0.00955'}
+4.0 4 10 {'COE2-EM': '0.00638', 'COE2-LIN': '0.00531', 'DM-PM-Q': '0.0123', 'Split-EM': '0.00891'}
+4.0 5 11 {'COE2-EM': '0.00459', 'COE2-LIN': '0.00714', 'DM-PM-Q': '0.0107', 'Split-EM': '0.00957'}
+4.0 6 12 {'COE2-EM': '0.00707', 'COE2-LIN': '0.00676', 'DM-PM-Q': '0.0155', 'Split-EM': '0.00813'}
+4.0 8 14 {'COE2-EM': '0.00624', 'COE2-LIN': '0.00623', 'DM-PM-Q': '0.0121', 'Split-EM': '0.011'}
+% bits Power
+1.0 2 6 {'COE2-EM': '0.000579', 'COE2-LIN': '0.00511', 'DM-PM-Q': '0.00202', 'Split-EM': '0.00174'}
+1.0 3 7 {'COE2-EM': '0.000329', 'COE2-LIN': '0.000614', 'DM-PM-Q': '0.000399', 'Split-EM': '0.000879'}
+1.0 4 8 {'COE2-EM': '0.000202', 'COE2-LIN': '0.000872', 'DM-PM-Q': '0.000367', 'Split-EM': '0.000963'}
+1.0 5 9 {'COE2-EM': '0.000269', 'COE2-LIN': '0.000856', 'DM-PM-Q': '0.000339', 'Split-EM': '0.000996'}
+1.0 6 10 {'COE2-EM': '0.000274', 'COE2-LIN': '0.000905', 'DM-PM-Q': '0.000444', 'Split-EM': '0.000719'}
+1.0 8 12 {'COE2-EM': '0.00019', 'COE2-LIN': '0.000789', 'DM-PM-Q': '0.000418', 'Split-EM': '0.000706'}
+4.0 2 6 {'COE2-EM': '0.00681', 'COE2-LIN': '0.0124', 'DM-PM-Q': '0.00821', 'Split-EM': '0.00117'}
+4.0 3 7 {'COE2-EM': '4.4e-05', 'COE2-LIN': '3.33e-05', 'DM-PM-Q': '1.71e-05', 'Split-EM': '2.06e-05'}
+4.0 4 8 {'COE2-EM': '7.56e-06', 'COE2-LIN': '1.62e-05', 'DM-PM-Q': '2.02e-05', 'Split-EM': '9.21e-06'}
+4.0 5 9 {'COE2-EM': '6.41e-06', 'COE2-LIN': '1.18e-05', 'DM-PM-Q': '9.32e-06', 'Split-EM': '1.32e-05'}
+4.0 6 10 {'COE2-EM': '9.21e-06', 'COE2-LIN': '1.64e-05', 'DM-PM-Q': '1.1e-05', 'Split-EM': '9.62e-06'}
+4.0 8 12 {'COE2-EM': '9.93e-06', 'COE2-LIN': '9.91e-06', 'DM-PM-Q': '1.03e-05', 'Split-EM': '7e-06'}
