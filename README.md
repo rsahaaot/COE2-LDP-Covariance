@@ -1,8 +1,7 @@
 # COE2: Communication-Efficient Covariance Estimation from Quantized LDP Reports
 
 Code, data pointers and results for the paper
-*COE2: Communication-Efficient Covariance Estimation from Quantized Local Differentially Private Reports*
-(R. Saha, G. Kumar, M. Conti).
+
 
 COE2 estimates the mean vector and covariance matrix of bounded numerical data under
 epsilon-local differential privacy. Each user is assigned a task independently of the data,
